@@ -4,8 +4,8 @@ Download the Java Edition resource pack for Foxcraft’s Mob Mashers from [Relea
 
 ## Current release
 
-[Download v1.1.80](https://github.com/mcfoxcraft/FoxMobMashers-Pack/releases/download/v1.1.80/foxmobmashers-resourcepack.zip) · [SHA-1 checksum](https://github.com/mcfoxcraft/FoxMobMashers-Pack/releases/download/v1.1.80/foxmobmashers-resourcepack.zip.sha1)
+[Download v1.1.81](https://github.com/mcfoxcraft/FoxMobMashers-Pack/releases/download/v1.1.81/foxmobmashers-resourcepack.zip) · [SHA-1 checksum](https://github.com/mcfoxcraft/FoxMobMashers-Pack/releases/download/v1.1.81/foxmobmashers-resourcepack.zip.sha1)
 
-The lobby, weapon slots and replay controls now match the Graveyard HUD. The selected slot has a red inset and a brass rim. The seven shortcuts, replay controls and animated bats work as before.
+Health and XP now sit on either side of your level in the Graveyard HUD. The character picker, shop, Bestiary and level-up menus share the hotbar's artwork. The animated bats and sleeping coffin are still there.
 
-`1ddc82305d5cb39fab6d12995a92b54955423b9b`
+`50cef42110a1de03a411b1c72889964decdb32c4`
